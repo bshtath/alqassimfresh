@@ -222,7 +222,7 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
       </div>
     </div>
     <div class="home">
-      <img src="img/truck.jpg" alt="شاحنة توريد بيضاء بجانب نخلة" loading="lazy">
+      <img src="img/truck.jpg" alt="شاحنة نقل على طريق صحراوي في السعودية" loading="lazy">
       <div><small>مقرّنا</small><h3>بريدة — القصيم</h3><span>ومنها نورّد إلى السعودية وقطر والإمارات والكويت</span></div>
     </div>
   </div>
@@ -353,15 +353,15 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
 
   const cats = [
     {n:"الخضروات والفواكه",d:"خضار وفواكه طازجة يومياً",img:"veg",alt:"صناديق طماطم وخيار طازج"},
-    {n:"التمور",d:"تمور القصيم بأصنافها",img:"dates",alt:"تمر طازج في صندوق"},
-    {n:"رقائق السمبوسة والمطبق",d:"رقائق جاهزة للمطاعم والبيوت",img:"samosa",alt:"تجهيز السمبوسة برقائق العجين"},
+    {n:"التمور",d:"تمور القصيم بأصنافها",img:"dates",alt:"رطب أصفر طازج من سوق سعودي"},
+    {n:"رقائق السمبوسة والمطبق",d:"رقائق جاهزة للمطاعم والبيوت",img:"samosa",alt:"صحن سمبوسة صغيرة مقرمشة",pos:"50% 80%"},
     {n:"الشابورة والمخبوزات",d:"شابورة ومخبوزات بكميات الجملة",img:"bakery",alt:"شرائح خبز محمّص على صينية"},
     {n:"الأجبان والألبان",d:"أجبان وألبان طازجة",img:"dairy",alt:"جبن وحليب وبيض على طاولة خشب"},
     {n:"المجمدات",d:"قسم جديد نجهّزه حالياً",img:"frozen",alt:"خضار مجمدة مشكلة",soon:1}
   ];
   document.getElementById("cgrid").innerHTML = cats.map(c=>`
     <a class="cat${c.soon?" later":""}" href="${wa(c.soon?"السلام عليكم، أبي أعرف متى يتوفر قسم المجمدات":"السلام عليكم، أبي عرض سعر لقسم: "+c.n)}" target="_blank" rel="noopener">
-      <div class="pic"><img src="img/${c.img}.jpg" alt="${esc(c.alt)}" loading="lazy">${c.soon?'<span class="soon">قريباً</span>':''}</div>
+      <div class="pic"><img src="img/${c.img}.jpg" alt="${esc(c.alt)}"${c.pos?` style="object-position:${c.pos}"`:""} loading="lazy">${c.soon?'<span class="soon">قريباً</span>':''}</div>
       <div><div><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><span>${c.soon?"أبلغني ←":"عرض سعر ←"}</span></div>
     </a>`).join("");
 
