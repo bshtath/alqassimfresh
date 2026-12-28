@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><clipPath id="c"><circle cx="100" cy="100" r="100"/></clipPath></defs>
+  <circle cx="100" cy="100" r="100" fill="#3b7a44"/>
+  <g fill="#fff" clip-path="url(#c)">
+    <path d="M97 110 C82 80 52 64 16 66 C28 92 62 104 97 110Z"/>
+    <path d="M103 110 C118 80 148 64 184 66 C172 92 138 104 103 110Z"/>
+    <path d="M-2 93 C38 95 76 104 100 124 C124 104 162 95 202 93 L202 111 C164 114 126 124 100 150 C74 124 36 114 -2 111Z"/>
+  </g>
+</svg>

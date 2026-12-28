@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>القصيم فريش</title>
+<meta name="claude:search" content="موقع شركة توريد منتجات غذائية بالجملة: واجهة بصورة مزرعة نخيل، شريط مزايا، قسم من نحن بصورة شاحنة توريد، ستة أقسام منتجات بصور حقيقية، نطاق توريد لأربع دول خليجية، ونموذج طلب تعاون تجاري يرسل عبر واتساب. تصميم أبيض وأخضر بخط عربي نسخي. يشبه مواقع موردي الأغذية للمطاعم والأسواق.">
+<meta name="description" content="منتجات القصيم الطازجة — توريد بالجملة للخضار والفواكه والتمور والمخبوزات والأجبان من القصيم إلى السعودية وقطر والإمارات والكويت، مع استقبال طلبات الأفراد.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%20%20%3Cdefs%3E%3CclipPath%20id%3D%22c%22%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22100%22%20r%3D%22100%22/%3E%3C/clipPath%3E%3C/defs%3E%20%20%3Ccircle%20cx%3D%22100%22%20cy%3D%22100%22%20r%3D%22100%22%20fill%3D%22%233b7a44%22/%3E%20%20%3Cg%20fill%3D%22%23fff%22%20clip-path%3D%22url%28%23c%29%22%3E%20%20%20%20%3Cpath%20d%3D%22M97%20110%20C82%2080%2052%2064%2016%2066%20C28%2092%2062%20104%2097%20110Z%22/%3E%20%20%20%20%3Cpath%20d%3D%22M103%20110%20C118%2080%20148%2064%20184%2066%20C172%2092%20138%20104%20103%20110Z%22/%3E%20%20%20%20%3Cpath%20d%3D%22M-2%2093%20C38%2095%2076%20104%20100%20124%20C124%20104%20162%2095%20202%2093%20L202%20111%20C164%20114%20126%20124%20100%20150%20C74%20124%2036%20114%20-2%20111Z%22/%3E%20%20%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1712);--alt:light-dark(#f5f8f4,#142019);--ink:light-dark(#1b241e,#e9efe9);--soft:light-dark(#56635a,#a9b7ad);
+--green:light-dark(#3b7a44,#8cc79c);--gbtn:#3b7a44;--line:light-dark(#e3e9e3,#26352b);--card:light-dark(#fff,#18241c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;font-weight:700;line-height:1.25;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h2 em,h1 em{font-style:normal;font-weight:500;display:block}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.label{color:var(--green);font-weight:600;font-size:14px;margin:0 0 12px}
+.lead{color:var(--soft);font-size:17px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:6px;background:var(--gbtn);color:#fff;font:600 15px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:1.5px solid var(--gbtn);cursor:pointer}
+.btn.line{background:transparent;color:var(--ink);border-color:currentColor}
+.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #8cc79c;outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:72px;padding-inline:max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand b{font:700 21px "Noto Naskh Arabic",serif;display:block;line-height:1.1}
+.brand small{font-size:11px;color:var(--soft)}
+nav{display:flex;gap:24px;margin-inline-start:auto;font-size:15px}
+nav a{text-decoration:none}nav a:hover{color:var(--green)}
+.navbtns{display:flex;gap:10px}
+.navbtns .btn{min-height:40px;padding:0 16px;font-size:14px}
+#menuBtn{display:none;margin-inline-start:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font-size:20px}
+@media(max-width:980px){nav,.navbtns .line{display:none}#menuBtn{display:block}.navbtns{order:3}
+ header.open nav{display:flex;flex-direction:column;position:absolute;inset:72px 0 auto;background:var(--bg);padding:12px max(5vw,16px) 20px;border-bottom:1px solid var(--line);gap:4px}
+ header.open nav a{padding:10px 0}}
+@media(max-width:480px){.navbtns{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.hero .scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to left,#0b1a10e6 0%,#0b1a10b3 40%,#0b1a1033 80%),linear-gradient(to top,#0b1a10aa,#0b1a1000 50%)}
+.hero .wrap{width:100%}
+.hero .label{color:#a9dcb5}
+.hero h1{font-size:clamp(38px,6vw,68px);max-width:12em}
+.hero p{font-size:18px;max-width:34em;opacity:.92;margin:18px 0 28px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.line{color:#fff}
+
+/* features strip */
+.feats{background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+.feats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.feats div{padding:26px 18px;display:flex;gap:14px;align-items:center;border-inline-start:1px solid var(--line)}
+.feats div:first-child{border:0}
+.feats svg{flex:none;width:38px;height:38px;color:var(--green)}
+.feats b{display:block;font-size:16px}
+.feats span{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.feats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.feats div:nth-child(3){border:0}}
+@media(max-width:480px){.feats .wrap{grid-template-columns:minmax(0,1fr)}.feats div{border:0;border-top:1px solid var(--line)}.feats div:first-child{border:0}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about p{color:var(--soft);margin:18px 0 0;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(24px,4vw,56px);margin:32px 0}
+.stats b{display:block;font:700 34px "Noto Naskh Arabic",serif;color:var(--ink)}
+.stats span{font-size:14px;color:var(--soft)}
+.home{border-radius:10px;overflow:hidden;background:var(--alt);border:1px solid var(--line)}
+.home img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.home div{padding:20px 22px}
+.home small{color:var(--green);font-weight:600}
+.home h3{font-size:24px;margin:4px 0}
+.home span{color:var(--soft)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* categories */
+.cats{background:var(--alt)}
+.cats .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:18px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s}
+.cat:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.cat{transition:none}.cat:hover{transform:none}}
+.cat .pic{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--alt)}
+.cat .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.cat:hover .pic img{transform:scale(1.04)}
+.cat .soon{position:absolute;top:12px;inset-inline-start:12px;background:#fff;color:#2c5e34;font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.cat.later .pic img{filter:saturate(.6)}
+@media(prefers-reduced-motion:reduce){.cat .pic img{transition:none}}
+.cat div:last-child{padding:16px 18px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cat h3{font-size:21px}
+.cat span{color:var(--green);font-weight:600;font-size:14px;white-space:nowrap}
+.cat p{margin:2px 0 0;color:var(--soft);font-size:14px}
+
+/* reach */
+.reach{background:var(--bg)}
+.reach .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
+.countries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.countries div{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--alt)}
+.countries b{display:block;font:700 26px "Noto Naskh Arabic",serif}
+.countries span{color:var(--soft);font-size:14px}
+.countries .home-c{background:#2c5e34;border-color:#2c5e34;color:#fff}.countries .home-c span{color:#d8eadb}
+@media(max-width:860px){.reach .wrap{grid-template-columns:minmax(0,1fr)}}
+.band-photo{position:relative;color:#fff;isolation:isolate;text-align:center}
+.band-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band-photo::after{content:"";position:absolute;inset:0;background:#0b1a10b8;z-index:-1}
+.band-photo p{max-width:56ch;margin:14px auto 26px;opacity:.9;font-size:17px}
+.band-photo .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.band-photo .btn.line{color:#fff}
+/* who we serve */
+.serve .wrap{text-align:center}
+.serve .lead{margin:14px auto 0}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:36px}
+.who div{background:var(--bg);padding:28px 16px}
+.who svg{width:40px;height:40px;color:var(--green)}
+.who b{display:block;margin-top:10px;font-size:17px}
+.who span{font-size:14px;color:var(--soft)}
+
+/* trade */
+.trade{background:#2c5e34;color:#eef5ef}
+.trade .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.trade .label{color:#a9dcb5}
+.trade p{opacity:.85;max-width:56ch}
+.trade ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.trade li{display:flex;gap:10px;align-items:center}
+.trade li::before{content:"";width:22px;height:22px;flex:none;border-radius:50%;background:#a9dcb5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' stroke='%232c5e34' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/14px no-repeat}
+form{background:#fff;color:#1b241e;border-radius:10px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
+form h3{font-size:24px}
+form label{display:grid;gap:6px;font-size:14px;font-weight:500}
+form input,form select{font:16px "IBM Plex Sans Arabic",sans-serif;min-height:46px;padding:0 12px;border:1px solid #cfd8d0;border-radius:6px;background:#fff;color:#1b241e;width:100%}
+form .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+form small{color:#56635a}
+#formMsg{color:#2d5a3d;font-weight:600;min-height:1.5em;margin:0}
+@media(max-width:860px){.trade .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* contact / footer */
+footer{background:#1d3f23;color:#d8e4da;padding-inline:max(5vw,16px)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px;padding-block:56px 32px}
+footer h4{margin:0 0 12px;font-size:15px;color:#fff}
+footer a{text-decoration:none;display:block;padding:4px 0;opacity:.85}footer a:hover{opacity:1}
+footer .ltr{direction:ltr;text-align:right}
+footer .brand b{color:#fff}footer .brand small{color:#a9b7ad}
+footer p{opacity:.8;font-size:14px;max-width:34ch}
+.base{border-top:1px solid #ffffff22;padding-block:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;opacity:.7}
+@media(max-width:860px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+.wa-float{position:fixed;inset-inline-start:18px;bottom:18px;z-index:8;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px #0003}
+.wa-float svg{width:30px;height:30px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="lc"><circle cx="100" cy="100" r="100"/></clipPath></defs></svg>
+
+<header id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="القصيم فريش">
+      <svg class="mark" width="42" height="42" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#3b7a44"/><g fill="#fff" clip-path="url(#lc)"><path d="M97 110 C82 80 52 64 16 66 C28 92 62 104 97 110Z"/><path d="M103 110 C118 80 148 64 184 66 C172 92 138 104 103 110Z"/><path d="M-2 93 C38 95 76 104 100 124 C124 104 162 95 202 93 L202 111 C164 114 126 124 100 150 C74 124 36 114 -2 111Z"/></g></svg>
+      <span><b>القصيم فريش</b><small>منتجات القصيم الطازجة</small></span>
+    </a>
+    <nav aria-label="القائمة">
+      <a href="#top">الرئيسية</a>
+      <a href="#about">من نحن</a>
+      <a href="#range">أقسام المنتجات</a>
+      <a href="#reach">نطاق التوريد</a>
+      <a href="#trade">تعاون تجاري</a>
+    </nav>
+    <div class="navbtns">
+      <a class="btn line" href="#contact">تواصل معنا</a>
+      <a class="btn" href="#trade">اطلب عرض سعر</a>
+    </div>
+    <button id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="hero band" id="top">
+  <!-- Qassim farm at first light: palm grove, field rows, crates -->
+  <img class="scene" src="img/hero.jpg" alt="مزرعة نخيل تمر وقت الحصاد" fetchpriority="high">
+  <div class="wrap">
+    <p class="label">من القصيم إلى الخليج</p>
+    <h1>شريكك في التوريد بالجملة<em>لأجود منتجات القصيم</em></h1>
+    <p>نورّد الخضار والفواكه والتمور والمخبوزات والأجبان للشركات والمطاعم والأسواق في السعودية وقطر والإمارات والكويت، ونستقبل طلبات الأفراد كذلك.</p>
+    <div class="acts">
+      <a class="btn" href="#trade">اطلب عرض سعر بالجملة</a>
+      <a class="btn line wa" href="#contact">طلبات الأفراد</a>
+    </div>
+  </div>
+</section>
+
+<section class="feats" aria-label="مزايانا">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c0-6 0-9-4-13M12 21c0-5 2-8 6-10M8 8c-3 0-5 2-5 5 3 0 5-2 5-5zM18 11c0-3 2-5 4-5 0 3-2 5-4 5z"/></svg><p style="margin:0"><b>من مزارع القصيم</b><span>مصدر محلي موثوق</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><p style="margin:0"><b>توريد خليجي</b><span>السعودية، قطر، الإمارات، الكويت</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><p style="margin:0"><b>كميات الجملة</b><span>للشركات والمطاعم والأسواق</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h18l-2 13H5z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg><p style="margin:0"><b>طلبات الأفراد</b><span>نستقبلها عبر واتساب</span></p></div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <p class="label">عن القصيم فريش</p>
+      <h2>مورّد غذائي من بريدة<em>يخدم أسواق الخليج</em></h2>
+      <p>منتجات القصيم الطازجة شركة من بريدة، نجمع أجود محاصيل ومنتجات القصيم ونوردها بالجملة للشركات والمطاعم والفنادق والأسواق داخل السعودية وفي قطر والإمارات والكويت.</p>
+      <p>نغطي ستة أقسام من الخضار والفواكه والتمور، إلى رقائق السمبوسة والمطبق والشابورة والمخبوزات والأجبان والألبان، والمجمدات قريباً. هدفنا شراكات توريد طويلة، ونرحب كذلك بطلبات الأفراد.</p>
+      <div class="stats">
+        <div><b>٤ دول</b><span>نطاق التوريد</span></div>
+        <div><b>٦ أقسام</b><span>منتجات غذائية</span></div>
+        <div><b>بريدة</b><span>مقرّنا الرئيسي</span></div>
+      </div>
+      <div class="acts" style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn" href="#range">تصفّح المنتجات</a>
+        <a class="btn line" href="#trade">طلب تعاون تجاري</a>
+      </div>
+    </div>
+    <div class="home">
+      <img src="img/truck.jpg" alt="صناديق وسلال خضار وفواكه محمّلة في سيارة توريد" loading="lazy">
+      <div><small>مقرّنا</small><h3>بريدة — القصيم</h3><span>ومنها نورّد إلى السعودية وقطر والإمارات والكويت</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band cats" id="range">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="label">تشكيلتنا</p><h2>أقسام المنتجات</h2></div>
+      <a class="btn line" href="#trade">طلب تعاون تجاري</a>
+    </div>
+    <div class="cgrid" id="cgrid"></div>
+  </div>
+</section>
+
+<section class="band reach" id="reach">
+  <div class="wrap">
+    <div>
+      <p class="label">نطاق التوريد</p>
+      <h2>من بريدة<em>إلى أربع دول خليجية</em></h2>
+      <p class="lead">ننسّق مع عملائنا في كل دولة على الكميات ومواعيد التوريد. تواصل معنا وحدّد وجهتك، ونرتّب لك أنسب طريقة شحن.</p>
+    </div>
+    <div class="countries">
+      <div class="home-c"><b>السعودية</b><span>المقر في بريدة، والتوريد لجميع المناطق</span></div>
+      <div><b>قطر</b><span>توريد بالجملة</span></div>
+      <div><b>الإمارات</b><span>توريد بالجملة</span></div>
+      <div><b>الكويت</b><span>توريد بالجملة</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-photo">
+  <img src="img/warehouse.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>تبحث عن مورّد ثابت لنشاطك؟</h2>
+    <p>نجهّز لك عرض سعر حسب الأقسام والكميات والدولة، ونرتّب جدول توريد يناسبك.</p>
+    <div class="acts"><a class="btn" href="#trade">اطلب عرض سعر</a><a class="btn line wa" href="#contact">كلّمنا واتساب</a></div>
+  </div>
+</section>
+
+<section class="band serve" id="serve">
+  <div class="wrap">
+    <p class="label">نخدم</p>
+    <h2>نخدم الشركات، ونرحب بالأفراد</h2>
+    <p class="lead">تركيزنا الأساسي على التعاون التجاري والتوريد بالجملة، ومع ذلك نستقبل طلبات الأفراد عبر واتساب.</p>
+    <div class="who" id="who"></div>
+  </div>
+</section>
+
+<section class="band trade" id="trade">
+  <div class="wrap">
+    <div>
+      <p class="label">تعاون تجاري</p>
+      <h2>لنبدأ شراكة توريد<em>بأسعار الجملة</em></h2>
+      <p>سواء كنت سوبرماركت أو مطعم أو شركة تموين أو موزّع في السعودية أو قطر أو الإمارات أو الكويت، عبّ النموذج ونرجع لك بعرض سعر.</p>
+      <ul>
+        <li>أسعار خاصة حسب الكمية</li>
+        <li>مسؤول حساب يتابع طلباتك</li>
+        <li>جدول توريد متفق عليه</li>
+        <li>ستة أقسام من مورّد واحد</li>
+      </ul>
+    </div>
+    <form id="tradeForm" novalidate>
+      <h3>طلب عرض سعر بالجملة</h3>
+      <div class="two">
+        <label>الاسم<input id="fName" required autocomplete="name"></label>
+        <label>اسم النشاط<input id="fBiz" required autocomplete="organization"></label>
+      </div>
+      <div class="two">
+        <label>نوع النشاط
+          <select id="fType"><option>سوبرماركت / أسواق</option><option>مطعم</option><option>فندق / تموين</option><option>مخبز / كافيه</option><option>موزّع / تاجر جملة</option><option>أخرى</option></select>
+        </label>
+        <label>الدولة
+          <select id="fCountry"><option>السعودية</option><option>قطر</option><option>الإمارات</option><option>الكويت</option></select>
+        </label>
+      </div>
+      <div class="two">
+        <label>المدينة<input id="fCity" autocomplete="address-level2"></label>
+        <label>القسم المطلوب
+          <select id="fCat"><option>أكثر من قسم</option><option>الخضروات والفواكه</option><option>التمور</option><option>رقائق السمبوسة والمطبق</option><option>الشابورة والمخبوزات</option><option>الأجبان والألبان</option></select>
+        </label>
+      </div>
+      <label>رقم الجوال مع مفتاح الدولة<input id="fPhone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="+966 5x xxx xxxx" dir="ltr"></label>
+      <button class="btn" type="submit">إرسال الطلب عبر واتساب</button>
+      <small>بيفتح لك واتساب برسالة جاهزة فيها بياناتك، وتضغط إرسال.</small>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top"><svg class="mark" width="42" height="42" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#3b7a44"/><g fill="#fff" clip-path="url(#lc)"><path d="M97 110 C82 80 52 64 16 66 C28 92 62 104 97 110Z"/><path d="M103 110 C118 80 148 64 184 66 C172 92 138 104 103 110Z"/><path d="M-2 93 C38 95 76 104 100 124 C124 104 162 95 202 93 L202 111 C164 114 126 124 100 150 C74 124 36 114 -2 111Z"/></g></svg><span><b>القصيم فريش</b><small>منتجات القصيم الطازجة</small></span></a>
+      <p>توريد بالجملة لمنتجات القصيم الغذائية إلى السعودية وقطر والإمارات والكويت، مع استقبال طلبات الأفراد.</p>
+    </div>
+    <div>
+      <h4>تواصل معنا</h4>
+      <a class="ltr wa" href="#contact">واتساب: 056 950 2222</a>
+      <a class="ltr" href="tel:+966569502222">اتصال: 056 950 2222</a>
+      <a class="ltr" href="mailto:care@alqassimfresh.com">care@alqassimfresh.com</a>
+    </div>
+    <div>
+      <h4>المقر ونطاق التوريد</h4>
+      <a>بريدة — القصيم</a>
+      <a>السعودية · قطر · الإمارات · الكويت</a>
+    </div>
+    <div>
+      <h4>روابط</h4>
+      <a href="#about">من نحن</a>
+      <a href="#range">أقسام المنتجات</a>
+      <a href="#trade">تعاون تجاري</a>
+    </div>
+  </div>
+  <div class="wrap base">
+    <span>© <span id="yr"></span> منتجات القصيم الطازجة</span>
+    <span>الرقم الضريبي 310401958800003</span>
+  </div>
+</footer>
+
+<a class="wa-float wa" href="#contact" aria-label="راسلنا على واتساب"><svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg></a>
+
+<script>
+{
+  const WA = "966569502222";
+  const wa = m => `https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+  const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+  const cats = [
+    {n:"الخضروات والفواكه",d:"خضار وفواكه طازجة يومياً",img:"veg",alt:"صناديق طماطم وخيار طازج"},
+    {n:"التمور",d:"تمور القصيم بأصنافها",img:"dates",alt:"تمر طازج في صندوق"},
+    {n:"رقائق السمبوسة والمطبق",d:"رقائق جاهزة للمطاعم والبيوت",img:"samosa",alt:"سمبوسة ذهبية مقرمشة"},
+    {n:"الشابورة والمخبوزات",d:"شابورة ومخبوزات بكميات الجملة",img:"bakery",alt:"شرائح خبز محمّص على صينية"},
+    {n:"الأجبان والألبان",d:"أجبان وألبان طازجة",img:"dairy",alt:"جبن وحليب وبيض على طاولة خشب"},
+    {n:"المجمدات",d:"قسم جديد نجهّزه حالياً",img:"frozen",alt:"خضار مجمدة مشكلة",soon:1}
+  ];
+  document.getElementById("cgrid").innerHTML = cats.map(c=>`
+    <a class="cat${c.soon?" later":""}" href="${wa(c.soon?"السلام عليكم، أبي أعرف متى يتوفر قسم المجمدات":"السلام عليكم، أبي عرض سعر لقسم: "+c.n)}" target="_blank" rel="noopener">
+      <div class="pic"><img src="img/${c.img}.jpg" alt="${esc(c.alt)}" loading="lazy">${c.soon?'<span class="soon">قريباً</span>':''}</div>
+      <div><div><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><span>${c.soon?"أبلغني ←":"عرض سعر ←"}</span></div>
+    </a>`).join("");
+
+  const ico = {
+    rest:'<path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 2-2 6 0 8v10"/>',
+    hotel:'<path d="M3 21V8l9-5 9 5v13M8 21v-6h8v6M8 10h.01M12 10h.01M16 10h.01"/>',
+    cafe:'<path d="M4 9h12v6a5 5 0 0 1-10 0zM16 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>',
+    shop:'<path d="M3 9l2-5h14l2 5M4 9v11h16V9M3 9h18M9 20v-6h6v6"/>',
+    home:'<path d="M3 11l9-7 9 7v9H3zM10 20v-5h4v5"/>'
+  };
+  const who = [["shop","الأسواق والسوبرماركت","توريد منتظم بالجملة"],["rest","المطاعم","خضار ورقائق وأجبان"],["hotel","الفنادق والتموين","كميات كبيرة بجودة ثابتة"],["cafe","المخابز والكافيهات","شابورة وألبان"],["home","الأفراد","طلبات عبر واتساب"]];
+  document.getElementById("who").innerHTML = who.map(([i,t,s])=>`<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ico[i]}</svg><b>${t}</b><span>${s}</span></div>`).join("");
+
+  for(const a of document.querySelectorAll("a.wa")){a.href=wa("السلام عليكم، أبي أطلب من القصيم فريش");a.target="_blank";a.rel="noopener";}
+
+  const hdr=document.getElementById("hdr"),mb=document.getElementById("menuBtn");
+  mb.addEventListener("click",()=>{const o=hdr.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
+  hdr.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>{hdr.classList.remove("open");mb.setAttribute("aria-expanded",false)}));
+
+  const f=document.getElementById("tradeForm"),msg=document.getElementById("formMsg");
+  f.addEventListener("submit",e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    if(!v("fName")||!v("fBiz")||!v("fPhone")){msg.textContent="فضلاً عبّ الاسم واسم النشاط ورقم الجوال.";return;}
+    const text=`السلام عليكم، أبي عرض سعر بالجملة من القصيم فريش\nالاسم: ${v("fName")}\nالنشاط: ${v("fBiz")} (${v("fType")})\nالدولة: ${v("fCountry")} — ${v("fCity")}\nالقسم: ${v("fCat")}\nالجوال: ${v("fPhone")}`;
+    const w=window.open(wa(text),"_blank","noopener");
+    msg.textContent = w ? "انفتح واتساب برسالتك — اضغط إرسال هناك." : "";
+    if(!w){msg.innerHTML=`<a href="${wa(text)}" target="_blank" rel="noopener">اضغط هنا لفتح واتساب برسالتك</a>`;}
+  });
+  document.getElementById("yr").textContent=new Date().getFullYear();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
