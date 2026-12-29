@@ -384,7 +384,7 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
   const who = [["shop","الأسواق والسوبرماركت","توريد منتظم بالجملة"],["rest","المطاعم","خضار ورقائق وأجبان"],["hotel","الفنادق والتموين","كميات كبيرة بجودة ثابتة"],["cafe","المخابز والكافيهات","شابورة وألبان"],["home","الأفراد","طلبات عبر واتساب"]];
   document.getElementById("who").innerHTML = who.map(([i,t,s])=>`<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ico[i]}</svg><b>${t}</b><span>${s}</span></div>`).join("");
 
-  for(const a of document.querySelectorAll("a.wa")){a.href=wa("السلام عليكم، أبي أطلب من القصيم فريش");a.target="_blank";a.rel="noopener";}
+  for(const a of document.querySelectorAll("a.wa")){a.href=wa("السلام عليكم\nشريك جديد وأرغب في التعاون");a.target="_blank";a.rel="noopener";}
 
   const hdr=document.getElementById("hdr"),mb=document.getElementById("menuBtn");
   mb.addEventListener("click",()=>{const o=hdr.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
