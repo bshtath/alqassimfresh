@@ -164,6 +164,32 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
 @media(max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 .wa-float{position:fixed;inset-inline-start:18px;bottom:18px;z-index:8;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px #0003}
 .wa-float svg{width:30px;height:30px}
+
+/* journey strip */
+.journey{background:var(--alt);padding:clamp(36px,5vw,60px) max(5vw,16px) clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+.jtitle{text-align:center;font-weight:800;font-size:clamp(20px,2.6vw,28px);margin:0 0 18px}
+.jtitle span{color:var(--green)}
+.jsvg{display:block;width:100%;max-width:1000px;margin:auto;height:auto;transform:scaleX(-1)}
+.jsvg .ico{stroke:var(--green);stroke-width:7}
+.jsvg .dots{stroke:#2ec4a0;stroke-width:4;stroke-dasharray:1 11}
+.jsvg .snow{stroke:#2ec4a0;stroke-width:2.6}
+.jsteps{list-style:none;margin:10px auto 0;padding:0;max-width:1000px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;text-align:center}
+.jsteps b{display:block;font-size:16px}.jsteps span{font-size:13.5px;color:var(--soft)}
+@media(max-width:640px){.jsteps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}}
+/* footer columns */
+footer .fgrid{grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:28px}
+.ftag{color:#8cd17d!important;font-size:19px!important;line-height:1.5;margin:0!important}
+.fline{display:block;width:64px;height:3px;background:#8cd17d;border-radius:2px;margin:16px 0 18px}
+.fabout .fline{width:130px}
+.fabout p{max-width:40ch}
+.fhead{display:flex;align-items:center;gap:12px;min-height:56px;padding:0!important;opacity:1!important}
+.fhead h4{margin:0!important;font-size:15px;line-height:1.35}
+.fic{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid #d8e4da;display:grid;place-items:center;color:#fff}
+.fic svg{width:24px;height:24px}
+a.fhead:hover .fic{background:#ffffff1a}
+@media(max-width:1100px){footer .fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.fabout{grid-column:1/-1}}
+@media(max-width:640px){footer .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){footer .fgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -179,6 +205,7 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
       <a href="#top">الرئيسية</a>
       <a href="#about">من نحن</a>
       <a href="#range">أقسام المنتجات</a>
+      <a href="kitchen.html">مطبخ القصيم فريش</a>
       <a href="#reach">نطاق التوريد</a>
       <a href="#trade">تعاون تجاري</a>
     </nav>
@@ -322,28 +349,62 @@ footer p{opacity:.8;font-size:14px;max-width:34ch}
   </div>
 </section>
 
-<footer id="contact">
+<section class="journey" aria-label="رحلة المنتج">
   <div class="wrap">
-    <div>
-      <a class="brand" href="#top"><svg class="mark" width="42" height="42" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#3b7a44"/><g fill="#fff" clip-path="url(#lc)"><path d="M97 110 C82 80 52 64 16 66 C28 92 62 104 97 110Z"/><path d="M103 110 C118 80 148 64 184 66 C172 92 138 104 103 110Z"/><path d="M-2 93 C38 95 76 104 100 124 C124 104 162 95 202 93 L202 111 C164 114 126 124 100 150 C74 124 36 114 -2 111Z"/></g></svg><span><b>القصيم فريش</b><small>منتجات القصيم الطازجة</small></span></a>
-      <p>توريد بالجملة لمنتجات القصيم الغذائية إلى السعودية وقطر والإمارات والكويت، مع استقبال طلبات الأفراد.</p>
+    <p class="jtitle">من المزرعة إلى عميلك — <span>سلسلة تبريد ما تنقطع</span></p>
+    <svg class="jsvg" viewBox="0 0 1000 170" role="img" aria-label="المزرعة ثم المستودع المبرّد ثم النقل ثم العميل">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path class="dots" d="M150 120 Q215 150 270 110"/><path class="dots" d="M420 70 Q500 10 580 70"/><path class="dots" d="M730 120 Q790 150 850 110"/>
+        <g transform="translate(212 132)"><g class="snow"><path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5M-2.5-7 0-4.5 2.5-7M-2.5 7 0 4.5 2.5 7"/></g></g><g transform="translate(500 34)"><g class="snow"><path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5M-2.5-7 0-4.5 2.5-7M-2.5 7 0 4.5 2.5 7"/></g></g><g transform="translate(792 132)"><g class="snow"><path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5M-2.5-7 0-4.5 2.5-7M-2.5 7 0 4.5 2.5 7"/></g></g>
+        <g class="ico">
+          <!-- farm -->
+          <path d="M40 140c30-22 80-26 110-14M30 150c40-20 100-20 130-6M60 150c20-12 50-16 80-10"/>
+          <path d="M78 128c2-26-2-46-10-64M70 66c-14-10-30-8-40 0M70 66c-6-14-20-22-34-20M70 66c10-14 26-16 38-10M70 66c12-6 28-2 36 8M70 66c2-14 10-24 22-28"/>
+          <path d="M118 122c0-18-2-30-8-42M112 82c-10-6-22-4-28 2M112 82c8-10 20-10 28-4M112 82c2-10 8-16 16-18"/>
+          <!-- warehouse -->
+          <path d="M290 150V78l70-40 70 40v72zM322 150v-52h76v52M360 98v52"/>
+          <!-- truck -->
+          <path d="M610 130V82h80v48M690 98h28l20 22v10h-48M606 100h-30M600 112h-22M618 130h-6M650 130h24"/>
+          <circle cx="634" cy="132" r="11"/><circle cx="716" cy="132" r="11"/>
+          <!-- store / customer -->
+          <path d="M870 150V96l50-36 50 36v54zM858 104l62-46 62 46M900 150v-30h22v30M936 112h22v18h-22z"/>
+        </g>
+        <g transform="translate(360 70) scale(1.25)"><g class="snow"><path d="M0-9V9M-7.8-4.5 7.8 4.5M-7.8 4.5 7.8-4.5M-2.5-7 0-4.5 2.5-7M-2.5 7 0 4.5 2.5 7"/></g></g>
+      </g>
+    </svg>
+    <ol class="jsteps">
+      <li><b>المزرعة</b><span>نختار أجود محاصيل القصيم</span></li>
+      <li><b>مستودع مبرّد</b><span>فرز وتغليف وحفظ بالتبريد</span></li>
+      <li><b>النقل</b><span>شاحنات مبرّدة داخل السعودية والخليج</span></li>
+      <li><b>عميلك</b><span>توصل طازجة لمطعمك ومحلك وبيتك</span></li>
+    </ol>
+  </div>
+</section>
+<footer id="contact">
+  <div class="wrap fgrid">
+    <div class="fabout">
+      <h4 class="ftag">منتجات القصيم الطازجة،<br>من القصيم إلى الخليج</h4>
+      <span class="fline"></span>
+      <p>منذ 2019 نجمع أجود منتجات القصيم ونوردها بالجملة للشركات والمطاعم والفنادق والأسواق في السعودية وقطر والإمارات والكويت، ونرحب بطلبات الأفراد.</p>
     </div>
     <div>
-      <h4>تواصل معنا</h4>
+      <div class="fhead"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4v8l-8 4-8-4z M4 8l8 4 8-4 M12 12v8"/></svg></span><h4>منتجاتنا</h4></div><span class="fline"></span>
+      <a href="#range">الخضروات والفواكه</a><a href="#range">التمور</a><a href="#range">رقائق السمبوسة والمطبق</a><a href="#range">المخبوزات والشابورة</a><a href="#range">الأجبان والألبان</a>
+    </div>
+    <div>
+      <div class="fhead"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></svg></span><h4>عن الشركة</h4></div><span class="fline"></span>
+      <a href="#about">من نحن</a><a href="#reach">نطاق التوريد</a><a href="#trade">تعاون تجاري</a>
+    </div>
+    <div>
+      <a class="fhead fbig" href="kitchen.html"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10v-4.2a4 4 0 1 0-2-7.3 3.5 3.5 0 0 0-6 0 4 4 0 1 0-2 7.3z M7 15h10"/></svg></span><h4>مطبخ القصيم فريش</h4></a><span class="fline"></span>
+      <a href="kitchen.html">وصفات السمبوسة والمعجنات</a><a href="kitchen.html">أطباق شعبية سعودية</a>
+    </div>
+    <div>
+      <div class="fhead"><span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h3l1.5 4-2 1.3a10 10 0 0 0 5.7 5.7l1.3-2 4 1.5v3a2 2 0 0 1-2 2A15 15 0 0 1 4.5 6a2 2 0 0 1 2-2z"/></svg></span><h4>تواصل معنا</h4></div><span class="fline"></span>
       <a class="wa" href="#contact">واتساب: <bdi dir="ltr">056 950 2222</bdi></a>
       <a href="tel:+966569502222">اتصال: <bdi dir="ltr">056 950 2222</bdi></a>
       <a class="ltr" href="mailto:care@alqassimfresh.com">care@alqassimfresh.com</a>
-    </div>
-    <div>
-      <h4>المقر ونطاق التوريد</h4>
       <a>بريدة — القصيم</a>
-      <a>السعودية · قطر · الإمارات · الكويت</a>
-    </div>
-    <div>
-      <h4>روابط</h4>
-      <a href="#about">من نحن</a>
-      <a href="#range">أقسام المنتجات</a>
-      <a href="#trade">تعاون تجاري</a>
     </div>
   </div>
   <div class="wrap base">
